@@ -1,16 +1,22 @@
 {
-  "name": "assignment10",
+  "name": "volleyball-tournament-manager-api",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "REST API for managing volleyball tournaments, teams, players, and matches",
+  "main": "server.js",
   "scripts": {
     "start": "node server.js",
     "setup": "node database/setup.js",
     "seed": "node database/seed.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "node --watch server.js"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "volleyball",
+    "tournament",
+    "express",
+    "sequelize",
+    "sqlite",
+    "jwt"
+  ],
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
